@@ -326,7 +326,7 @@ test = [
     { name = "pytest-cov", specifier = "==7.1.0" },
 ]
 typing = [
-    { name = "types-jsonschema", specifier = "==4.26.0.20261220" },
+    { name = "types-jsonschema", specifier = "==4.26.0.20261230" },
     { name = "types-pyyaml", specifier = "==6.0.12.20261220" },
 ]
 
@@ -1064,14 +1064,14 @@ wheels = [
 
 [[package]]
 name = "types-jsonschema"
-version = "4.26.0.20261220"
+version = "4.26.0.20261230"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "referencing" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/60/e4/8de259f2ead845da9296625bc0fc0f735fb6f1a77db6d63451650ff5d86d/types_jsonschema-4.26.0.20261220.tar.gz", hash = "sha256:3fd93d54ea2883f3a059b658f5c7e1a4e6d8fd837fbc8e8dd08215061b85390b", size = 16923, upload-time = "2026-12-20T07:18:38.04Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e6/74/4b088b75b4e7104085686da5605ca4d5adc637a485e2e04a30f7c6af5ff5/types_jsonschema-4.26.0.20261230.tar.gz", hash = "sha256:7e2ba816c3fea7a131ba818d7768c75c6bd347969a1acba9e4d9d81ac15d6eb1", size = 17100, upload-time = "2026-12-30T08:46:18.741Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3a/c3/692d33668b7479ed5d78b3d563df8ea6c9fb48f087fe6c53df33c19363dc/types_jsonschema-4.26.0.20261220-py3-none-any.whl", hash = "sha256:00cf3bb9c38d969e0c467a8679d7f85cc1dd0a1054b6e15ed98aad461ec1cf3e", size = 16160, upload-time = "2026-12-20T07:18:37.282Z" },
+    { url = "https://files.pythonhosted.org/packages/48/c9/c672329ba87b42100e0ae8c5c5a3883f3df462558c9907bc824c079ce20a/types_jsonschema-4.26.0.20261230-py3-none-any.whl", hash = "sha256:d0ad70345499692a1a427645e64616dd83af1c44ea4a7b51ba92f71b35ca1ae8", size = 16204, upload-time = "2026-12-30T08:46:17.996Z" },
 ]
 
 [[package]]
